@@ -16,6 +16,8 @@ The camera sends video to a Raspberry Pi 5, where OpenCV detects a black square,
 
 https://github.com/user-attachments/assets/2cb91d6c-d97f-4e35-8a04-a7be1e4af847
 
+https://github.com/user-attachments/assets/34f53cbb-a098-40d7-85a7-5d21c041e481
+
 ![Local UAV dashboard](assets/dashboard.png)
 
 ## Software
@@ -57,4 +59,7 @@ No components were harmed during assembly. Except for the laptop keyboard, which
   <br>
   <img src="assets/fpv.jpg" alt="FPV prototype components" width="48%">
   <img src="assets/esc.jpg" alt="SpeedyBee BLS 55A ESC" width="48%">
+  <br>
+  <img src="assets/final_front.jpg" alt="Front view of the assembled UAV prototype" width="48%">
+  <img src="assets/final_back.jpg" alt="Rear view of the assembled UAV prototype" width="48%">
 </p>
